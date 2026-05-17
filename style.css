@@ -1,0 +1,409 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Arial, sans-serif;
+  background:#f5efe8;
+  color:#222;
+}
+
+
+/* HERO */
+
+.hero{
+  position:relative;
+  height:500px;
+
+  display:flex;
+  align-items:flex-end;
+
+  padding:50px;
+
+  overflow:hidden;
+}
+
+.hero-bg{
+  position:absolute;
+  inset:0;
+
+  width:100%;
+  height:100%;
+
+  object-fit:cover;
+}
+
+.overlay{
+  position:absolute;
+  inset:0;
+
+  background:rgba(0,0,0,0.35);
+}
+
+.hero-content{
+  position:relative;
+  z-index:2;
+
+  max-width:500px;
+}
+
+.hero-content h1{
+  color:white;
+
+  font-size:54px;
+
+  line-height:1.1;
+
+  margin-bottom:30px;
+}
+
+.btn{
+  display:inline-block;
+
+  background:#7c3aed;
+  color:white;
+
+  text-decoration:none;
+
+  padding:15px 28px;
+
+  border-radius:12px;
+
+  font-weight:bold;
+}
+
+
+/* INFO */
+
+.info{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  gap:40px;
+
+  padding:80px;
+}
+
+.info-text{
+  max-width:550px;
+}
+
+.info-text h2{
+  font-size:42px;
+  line-height:1.2;
+
+  margin-bottom:20px;
+}
+
+.info-text p{
+  font-size:18px;
+  color:#666;
+}
+
+
+/* GRAPH */
+
+.graph{
+  position:relative;
+
+  width:250px;
+  height:130px;
+}
+
+.line{
+  position:absolute;
+
+  width:100%;
+  height:5px;
+
+  background:linear-gradient(to right,#ff7300,#00c896);
+
+  top:60px;
+
+  transform:rotate(-10deg);
+
+  border-radius:20px;
+}
+
+.dot{
+  position:absolute;
+
+  width:18px;
+  height:18px;
+
+  border-radius:50%;
+}
+
+.orange{
+  background:#ff7300;
+
+  left:0;
+  bottom:15px;
+}
+
+.green{
+  background:#00c896;
+
+  right:0;
+  top:10px;
+}
+
+
+/* STEPS */
+
+.step{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  gap:60px;
+
+  padding:60px 80px;
+}
+
+.reverse{
+  flex-direction:row-reverse;
+}
+
+.step-image img{
+  width:350px;
+  height:430px;
+
+  object-fit:cover;
+
+  border-radius:24px;
+}
+
+.step-text{
+  max-width:420px;
+}
+
+.number{
+  width:38px;
+  height:38px;
+
+  background:#7c3aed;
+  color:white;
+
+  border-radius:50%;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  margin-bottom:20px;
+}
+
+.step-text h3{
+  font-size:40px;
+
+  line-height:1.2;
+
+  margin-bottom:20px;
+}
+
+.step-text p{
+  color:#666;
+
+  font-size:18px;
+
+  line-height:1.6;
+}
+
+
+/* REVIEWS */
+
+.reviews{
+  display:flex;
+  justify-content:center;
+
+  gap:50px;
+
+  padding:80px;
+}
+
+.review-card{
+  max-width:300px;
+
+  text-align:center;
+}
+
+.quote{
+  font-size:70px;
+  line-height:1;
+}
+
+.orange-text{
+  color:#f2b28f;
+}
+
+.green-text{
+  color:#7fc8a9;
+}
+
+.review-card p{
+  color:#888;
+
+  line-height:1.7;
+
+  margin:20px 0;
+}
+
+.review-card h4{
+  color:#999;
+}
+
+
+/* CONTACT */
+
+.contact{
+  background:#0f1016;
+
+  color:white;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  padding:70px;
+}
+
+.contact-left{
+  max-width:500px;
+}
+
+.contact-left h2{
+  font-size:42px;
+
+  margin-bottom:20px;
+}
+
+.contact-left p{
+  color:#bbb;
+
+  line-height:1.7;
+}
+
+.contact-icon{
+  width:180px;
+  height:180px;
+
+  border:6px solid #f5efe8;
+
+  border-radius:30px;
+
+  position:relative;
+}
+
+.house-icon{
+  position:absolute;
+
+  inset:25px;
+
+  border:6px solid #f5efe8;
+
+  border-radius:20px;
+}
+
+
+/* FOOTER */
+
+.footer{
+  position:relative;
+
+  background-image:url('images/img5.jpg');
+
+  background-size:cover;
+  background-position:center;
+
+  padding:120px 70px;
+
+  overflow:hidden;
+}
+
+.footer-overlay{
+  position:absolute;
+  inset:0;
+
+  background:rgba(0,0,0,0.65);
+}
+
+.footer-content{
+  position:relative;
+  z-index:2;
+
+  max-width:700px;
+}
+
+.footer-content h2{
+  color:white;
+
+  font-size:42px;
+
+  line-height:1.3;
+
+  margin-bottom:30px;
+}
+
+.footer-btn{
+  display:inline-block;
+
+  background:#7c3aed;
+  color:white;
+
+  text-decoration:none;
+
+  padding:15px 28px;
+
+  border-radius:12px;
+
+  font-weight:bold;
+}
+
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+  .hero{
+    height:420px;
+    padding:30px;
+  }
+
+  .hero-content h1{
+    font-size:38px;
+  }
+
+  .info,
+  .step,
+  .reviews,
+  .contact{
+    flex-direction:column;
+
+    padding:50px 25px;
+  }
+
+  .reverse{
+    flex-direction:column;
+  }
+
+  .step-image img{
+    width:100%;
+    height:320px;
+  }
+
+  .step-text h3,
+  .info-text h2,
+  .contact-left h2,
+  .footer-content h2{
+    font-size:30px;
+  }
+
+  .footer{
+    padding:80px 25px;
+  }
+
+}
